@@ -92,3 +92,4 @@ dplyr::select(data, dplyr::all_of(nazwy_z_bledem))
 
 # Wybór jakiejkolwiek nazwy z zestawu
 dplyr::select(data, dplyr::any_of(nazwy_z_bledem))
+
